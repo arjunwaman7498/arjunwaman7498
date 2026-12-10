@@ -57,7 +57,21 @@ for (const [repoName,title,subtitle] of projects) {
   const card = '<svg xmlns="http://www.w3.org/2000/svg" width="420" height="150" viewBox="0 0 420 150"><defs><linearGradient id="p" x1="0" x2="1"><stop stop-color="#7c3aed"/><stop offset="1" stop-color="#06b6d4"/></linearGradient></defs><rect width="420" height="150" rx="16" fill="#0d1117" stroke="#30363d"/><rect x="0" y="0" width="6" height="150" rx="3" fill="url(#p)"/>' + text(25,42,17,title,"#e6edf3",700) + text(25,70,12,subtitle,"#8b949e") + text(25,112,13,"★ " + repo.stargazers_count + "    ⑂ " + repo.forks_count + "     " + (repo.language || "Multiple technologies"),"#c9d1d9") + text(25,135,10,"github.com/" + username + "/" + repoName,"#58a6ff") + "</svg>";
   await import("node:fs/promises").then(fs => fs.writeFile("assets/project-" + repoName + ".svg", card));
 }
+const activityCounts = {};
+for (const event of events) {
+  const day = event.created_at.slice(0,10);
+  activityCounts[day] = (activityCounts[day] || 0) + 1;
+}
+const cell = (x,y,count) => '<rect x="' + x + '" y="' + y + '" width="10" height="10" rx="2" fill="' + (count === 0 ? '#161b22' : count === 1 ? '#0e4429' : count < 4 ? '#006d32' : count < 7 ? '#26a641' : '#39d353') + '"/>';
+let activitySvg = '<svg xmlns="http://www.w3.org/2000/svg" width="800" height="150" viewBox="0 0 800 150"><rect width="800" height="150" rx="18" fill="#0d1117" stroke="#30363d"/>' + text(24,30,15,"RECENT PUBLIC GITHUB ACTIVITY","#8b949e",600);
+for (let i=0;i<84;i++) {
+  const date = new Date(); date.setUTCHours(0,0,0,0); date.setUTCDate(date.getUTCDate() - (83-i));
+  const key = date.toISOString().slice(0,10);
+  activitySvg += cell(24 + Math.floor(i/12)*15, 43 + (i%12)*8, activityCounts[key] || 0);
+}
+activitySvg += text(24,146,10,"Recent public events only · GitHub's private contribution totals are not exposed by this public endpoint.","#8b949e") + end;
 const fs = await import("node:fs/promises");
+await fs.writeFile("assets/public-activity.svg", activitySvg);
 await fs.writeFile("assets/github-stats.svg", stats);
 await fs.writeFile("assets/top-languages.svg", languageSvg);
 await fs.writeFile("assets/activity-streak.svg", streakSvg);
