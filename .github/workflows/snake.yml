@@ -1,8 +1,10 @@
-name: Generate contribution snake
+name: Generate profile visuals
 
 on:
   push:
     branches: [main]
+    paths-ignore:
+      - "assets/*.svg"
   schedule:
     - cron: "0 0 * * *"
   workflow_dispatch:
@@ -10,10 +12,41 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: profile-visuals
+  cancel-in-progress: true
+
 jobs:
-  build:
+  generate-profile-assets:
     runs-on: ubuntu-latest
     steps:
+      - name: Check out profile repository
+        uses: actions/checkout@v4
+        with:
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Generate local SVG assets
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: node scripts/generate-profile-assets.mjs
+
+      - name: Commit generated SVG assets
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/*.svg
+          if git diff --cached --quiet; then
+            echo "No visual changes to publish."
+          else
+            git commit -m "chore: refresh self-hosted profile visuals"
+            git push
+          fi
+
       - name: Generate contribution snake
         uses: Platane/snk@v3
         with:
@@ -22,7 +55,7 @@ jobs:
             dist/github-contribution-grid-snake.svg
             dist/github-contribution-grid-snake-dark.svg?palette=github-dark
 
-      - name: Publish to output branch
+      - name: Publish contribution snake
         uses: crazy-max/ghaction-github-pages@v4
         with:
           target_branch: output
