@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/hero.svg" alt="Arjun Waman — Full Stack Developer" width="100%" />
+<img src="https://raw.githubusercontent.com/arjunwaman7498/arjunwaman7498/main/assets/hero.svg" alt="Arjun Waman — Full Stack Developer" width="100%" />
 
 <br/>
 
@@ -142,7 +142,7 @@ A computer-vision project using **YOLOv8, Deep SORT, MediaPipe, OpenCV, and Flas
 
 <div align="center">
 
-<img src="assets/divider.svg" alt="" width="100%" />
+<img src="https://raw.githubusercontent.com/arjunwaman7498/arjunwaman7498/main/assets/divider.svg" alt="" width="100%" />
 
 **Thanks for visiting my profile!**
 
