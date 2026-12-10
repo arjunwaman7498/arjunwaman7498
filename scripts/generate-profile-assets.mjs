@@ -46,6 +46,71 @@ if (activeDays.length) {
   }
 }
 const streakSvg = start + text(32,42,20,"PUBLIC ACTIVITY STREAK","#8b949e",600) + text(32,125,64,streak,"#ffffff",700) + text(170,112,18,"consecutive active days") + text(32,175,13,"Based on recent public GitHub events; not the private contribution graph.","#8b949e") + end;
+
+/* Lifetime public + private contribution history.
+   Private counts are anonymized by GitHub and require a user-authorized token
+   with read:user scope, stored as the GH_CONTRIBUTIONS_TOKEN Actions secret. */
+const contributionToken = process.env.GH_CONTRIBUTIONS_TOKEN;
+let lifetimeSvg;
+if (contributionToken) {
+  const graphql = async (query) => {
+    const response = await fetch("https://api.github.com/graphql", {
+      method: "POST",
+      headers: { Authorization: "Bearer " + contributionToken, "Content-Type": "application/json" },
+      body: JSON.stringify({ query })
+    });
+    const result = await response.json();
+    if (!response.ok || result.errors) throw new Error("GitHub contribution GraphQL request failed: " + JSON.stringify(result.errors || result));
+    return result.data.user;
+  };
+  const firstYear = Number(user.created_at.slice(0, 4));
+  const currentYear = new Date().getUTCFullYear();
+  const yearly = [];
+  for (let year = firstYear; year <= currentYear; year++) {
+    const from = year + "-01-01T00:00:00Z";
+    const to = year + "-12-31T23:59:59Z";
+    const data = await graphql('{ user(login: "' + username + '") { contributionsCollection(from: "' + from + '", to: "' + to + '") { contributionCalendar { totalContributions restrictedContributionsCount } } } }');
+    const calendar = data.contributionsCollection.contributionCalendar;
+    const privateCount = calendar.restrictedContributionsCount;
+    const totalCount = calendar.totalContributions;
+    yearly.push({ year, publicCount: Math.max(0, totalCount - privateCount), privateCount, totalCount });
+  }
+  const totals = yearly.reduce((a, row) => ({
+    publicCount: a.publicCount + row.publicCount,
+    privateCount: a.privateCount + row.privateCount,
+    totalCount: a.totalCount + row.totalCount
+  }), { publicCount: 0, privateCount: 0, totalCount: 0 });
+  const height = 155 + yearly.length * 34;
+  lifetimeSvg = '<svg xmlns="http://www.w3.org/2000/svg" width="800" height="' + height + '" viewBox="0 0 800 ' + height + '"><rect width="800" height="' + height + '" rx="18" fill="#0d1117" stroke="#30363d"/>' +
+    text(28,34,18,"LIFETIME CONTRIBUTIONS · PUBLIC + PRIVATE","#8b949e",600) +
+    text(28,82,34,totals.totalCount.toLocaleString("en-US"),"#ffffff",700) +
+    text(28,106,11,"TOTAL CONTRIBUTIONS · ALL YEARS") +
+    text(285,82,25,totals.publicCount.toLocaleString("en-US"),"#58a6ff",700) +
+    text(285,106,11,"PUBLIC") +
+    text(520,82,25,totals.privateCount.toLocaleString("en-US"),"#a371f7",700) +
+    text(520,106,11,"PRIVATE · ANONYMIZED") +
+    '<path d="M28 125H772" stroke="#30363d"/>' +
+    text(28,148,11,"YEAR","#8b949e",600) +
+    text(260,148,11,"PUBLIC","#58a6ff",600) +
+    text(455,148,11,"PRIVATE","#a371f7",600) +
+    text(650,148,11,"TOTAL","#8b949e",600);
+  yearly.forEach((row, i) => {
+    const y = 174 + i * 34;
+    lifetimeSvg += text(28,y,14,row.year) +
+      text(260,y,14,row.publicCount.toLocaleString("en-US")) +
+      text(455,y,14,row.privateCount.toLocaleString("en-US")) +
+      text(650,y,14,row.totalCount.toLocaleString("en-US"));
+    if (i < yearly.length - 1) lifetimeSvg += '<path d="M28 ' + (y+10) + 'H772" stroke="#21262d"/>';
+  });
+  lifetimeSvg += text(28,height-15,10,"Private contribution counts are anonymized by GitHub; no private repository names or details are shown.","#8b949e") + end;
+} else {
+  lifetimeSvg = '<svg xmlns="http://www.w3.org/2000/svg" width="800" height="150" viewBox="0 0 800 150"><rect width="800" height="150" rx="18" fill="#0d1117" stroke="#30363d"/>' +
+    text(28,42,18,"LIFETIME CONTRIBUTIONS · PUBLIC + PRIVATE","#8b949e",600) +
+    text(28,82,14,"Connect the GH_CONTRIBUTIONS_TOKEN repository secret to publish lifetime totals.") +
+    text(28,112,11,"Use a GitHub token with read:user scope. The token is stored in Actions secrets, never in this repository.","#8b949e") + end;
+}
+await fs.writeFile("assets/lifetime-contributions.svg", lifetimeSvg);
+
 const projects = [
   ["online-job-portal-ai","ONLINE JOB PORTAL AI","Full-stack recruitment platform"],
   ["aura-fashion-store","AURA FASHION STORE","E-commerce · React · Node.js"],
