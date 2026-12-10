@@ -109,7 +109,7 @@ if (contributionToken) {
     text(28,82,14,"Connect the GH_CONTRIBUTIONS_TOKEN repository secret to publish lifetime totals.") +
     text(28,112,11,"Use a GitHub token with read:user scope. The token is stored in Actions secrets, never in this repository.","#8b949e") + end;
 }
-await fs.writeFile("assets/lifetime-contributions.svg", lifetimeSvg);
+await import("node:fs/promises").then(fs => fs.writeFile("assets/lifetime-contributions.svg", lifetimeSvg));
 
 const projects = [
   ["online-job-portal-ai","ONLINE JOB PORTAL AI","Full-stack recruitment platform"],
