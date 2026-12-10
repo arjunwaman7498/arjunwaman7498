@@ -15,7 +15,7 @@
 
 ---
 
-## \`whoami\` — About Me
+## `whoami` — About Me
 
 I'm **Arjun Waman**, a Full Stack Web Developer Intern at **The Edunest**, building responsive web experiences and practical application features.
 
@@ -69,7 +69,7 @@ I'm **Arjun Waman**, a Full Stack Web Developer Intern at **The Edunest**, build
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
 
-\`Data Structures & Algorithms\` · \`OOP\` · \`DBMS\` · \`Operating Systems\` · \`Computer Networks\`
+`Data Structures & Algorithms` · `OOP` · `DBMS` · `Operating Systems` · `Computer Networks`
 
 ---
 
