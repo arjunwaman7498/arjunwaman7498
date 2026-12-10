@@ -33,6 +33,7 @@ jobs:
       - name: Generate local SVG assets
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_CONTRIBUTIONS_TOKEN: ${{ secrets.GH_CONTRIBUTIONS_TOKEN }}
         run: node scripts/generate-profile-assets.mjs
 
       - name: Commit generated SVG assets
