@@ -77,18 +77,10 @@ I'm **Arjun Waman**, a Full Stack Web Developer Intern at **The Edunest**, build
 
 <div align="center">
 
-<a href="https://github.com/arjunwaman7498/online-job-portal-ai">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=arjunwaman7498&repo=online-job-portal-ai&theme=tokyonight&hide_border=true" alt="Online Job Portal AI repository card" />
-</a>
-<a href="https://github.com/arjunwaman7498/aura-fashion-store">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=arjunwaman7498&repo=aura-fashion-store&theme=tokyonight&hide_border=true" alt="AURA Fashion Store repository card" />
-</a>
-<a href="https://github.com/arjunwaman7498/astrratech-learning-academy">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=arjunwaman7498&repo=astrratech-learning-academy&theme=tokyonight&hide_border=true" alt="Astratech Learning Academy repository card" />
-</a>
-<a href="https://github.com/arjunwaman7498/nova-ai-platform">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=arjunwaman7498&repo=nova-ai-platform&theme=tokyonight&hide_border=true" alt="NOVA AI Platform repository card" />
-</a>
+<a href="https://github.com/arjunwaman7498/online-job-portal-ai"><img src="assets/project-online-job-portal-ai.svg" alt="Online Job Portal AI repository card" width="48%" /></a>
+<a href="https://github.com/arjunwaman7498/aura-fashion-store"><img src="assets/project-aura-fashion-store.svg" alt="AURA Fashion Store repository card" width="48%" /></a>
+<a href="https://github.com/arjunwaman7498/astrratech-learning-academy"><img src="assets/project-astrratech-learning-academy.svg" alt="Astratech Learning Academy repository card" width="48%" /></a>
+<a href="https://github.com/arjunwaman7498/nova-ai-platform"><img src="assets/project-nova-ai-platform.svg" alt="NOVA AI Platform repository card" width="48%" /></a>
 
 </div>
 
@@ -121,16 +113,17 @@ A computer-vision project using **YOLOv8, Deep SORT, MediaPipe, OpenCV, and Flas
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=arjunwaman7498&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub statistics" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=arjunwaman7498&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages" />
-
-<img width="70%" src="https://streak-stats.demolab.com?user=arjunwaman7498&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
+<img src="assets/github-stats.svg" alt="GitHub statistics generated from public repository data" width="100%" />
+<img src="assets/top-languages.svg" alt="Top programming languages across public repositories" width="100%" />
+<img src="assets/activity-streak.svg" alt="Recent public GitHub activity streak" width="100%" />
 
 </div>
 
 ---
 
 ## 🐍 Contribution Activity
+
+<img src="assets/public-activity.svg" alt="Recent public GitHub activity heatmap" width="100%" />
 
 <div align="center">
 
