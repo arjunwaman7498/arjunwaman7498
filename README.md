@@ -116,6 +116,7 @@ A computer-vision project using **YOLOv8, Deep SORT, MediaPipe, OpenCV, and Flas
 <img src="assets/github-stats.svg" alt="GitHub statistics generated from public repository data" width="100%" />
 <img src="assets/top-languages.svg" alt="Top programming languages across public repositories" width="100%" />
 <img src="assets/activity-streak.svg" alt="Recent public GitHub activity streak" width="100%" />
+<img src="assets/lifetime-contributions.svg" alt="Lifetime public and anonymized private GitHub contributions by year" width="100%" />
 
 </div>
 
