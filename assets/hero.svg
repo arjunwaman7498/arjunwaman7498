@@ -1,0 +1,44 @@
+<svg width="1200" height="390" viewBox="0 0 1200 390" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="390" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#07111F"/><stop offset=".55" stop-color="#101A35"/><stop offset="1" stop-color="#17112E"/>
+    </linearGradient>
+    <linearGradient id="aurora" x1="120" y1="20" x2="1100" y2="350" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#36D6C5" stop-opacity=".0"/><stop offset=".45" stop-color="#4F8CFF" stop-opacity=".48"/><stop offset="1" stop-color="#B66DFF" stop-opacity=".30"/>
+    </linearGradient>
+    <filter id="blur"><feGaussianBlur stdDeviation="34"/></filter>
+  </defs>
+  <rect width="1200" height="390" rx="28" fill="url(#bg)"/>
+  <ellipse cx="290" cy="65" rx="260" ry="95" fill="#1CCCB5" fill-opacity=".22" filter="url(#blur)">
+    <animate attributeName="cx" values="290;420;290" dur="12s" repeatCount="indefinite"/>
+  </ellipse>
+  <ellipse cx="930" cy="315" rx="300" ry="110" fill="#7957FF" fill-opacity=".28" filter="url(#blur)">
+    <animate attributeName="cx" values="930;790;930" dur="14s" repeatCount="indefinite"/>
+  </ellipse>
+  <path d="M0 260C190 175 300 350 490 250C680 150 790 80 980 160C1070 198 1135 178 1200 130V390H0V260Z" fill="url(#aurora)" opacity=".8"/>
+  <path d="M0 285C180 220 300 370 510 270C710 175 850 120 1030 190C1100 218 1150 210 1200 180" stroke="#69D9E8" stroke-opacity=".32" stroke-width="2">
+    <animate attributeName="d" dur="10s" repeatCount="indefinite" values="M0 285C180 220 300 370 510 270C710 175 850 120 1030 190C1100 218 1150 210 1200 180;M0 250C180 300 330 310 510 230C710 140 850 170 1030 220C1100 245 1150 170 1200 150;M0 285C180 220 300 370 510 270C710 175 850 120 1030 190C1100 218 1150 210 1200 180"/>
+  </path>
+  <g fill="#D8E7FF" fill-opacity=".65">
+    <circle cx="92" cy="78" r="2"/><circle cx="525" cy="58" r="1.5"/><circle cx="1080" cy="82" r="2"/><circle cx="760" cy="315" r="1.5"/>
+    <circle cx="92" cy="78" r="2"><animate attributeName="opacity" values=".2;1;.2" dur="3s" repeatCount="indefinite"/></circle>
+    <circle cx="1080" cy="82" r="2"><animate attributeName="opacity" values="1;.2;1" dur="4s" repeatCount="indefinite"/></circle>
+  </g>
+  <text x="76" y="106" fill="#9FB6D8" font-family="Arial,Helvetica,sans-serif" font-size="16" letter-spacing="4">FULL STACK DEVELOPER • AI ENTHUSIAST</text>
+  <text x="72" y="184" fill="#F4F7FF" font-family="Arial,Helvetica,sans-serif" font-size="58" font-weight="700">ARJUN WAMAN</text>
+  <text x="76" y="229" fill="#C7D6F1" font-family="Arial,Helvetica,sans-serif" font-size="22">Crafting modern web experiences &amp; intelligent applications.</text>
+  <rect x="76" y="274" width="230" height="42" rx="21" fill="#132B40" stroke="#54D7C5" stroke-opacity=".65"/>
+  <circle cx="99" cy="295" r="5" fill="#4FE0B9"><animate attributeName="opacity" values="1;.35;1" dur="1.8s" repeatCount="indefinite"/></circle>
+  <text x="116" y="301" fill="#D8F8F0" font-family="Arial,Helvetica,sans-serif" font-size="14">BUILDING • LEARNING • SHIPPING</text>
+  <rect x="805" y="74" width="320" height="226" rx="18" fill="#091321" fill-opacity=".78" stroke="#7895C8" stroke-opacity=".38"/>
+  <path d="M805 112H1125" stroke="#7895C8" stroke-opacity=".25"/>
+  <circle cx="830" cy="94" r="5" fill="#FF6B78"/><circle cx="848" cy="94" r="5" fill="#F5C56A"/><circle cx="866" cy="94" r="5" fill="#50D6A5"/>
+  <text x="832" y="148" fill="#8EA8CC" font-family="Courier New,monospace" font-size="14">$</text>
+  <text x="852" y="148" fill="#DCE8FA" font-family="Courier New,monospace" font-size="14">whoami</text>
+  <text x="832" y="180" fill="#55D9C5" font-family="Courier New,monospace" font-size="15">Full Stack Developer</text>
+  <text x="832" y="211" fill="#8EA8CC" font-family="Courier New,monospace" font-size="13">const stack = [</text>
+  <text x="850" y="236" fill="#B8C9E8" font-family="Courier New,monospace" font-size="13">"React", "Node.js",</text>
+  <text x="850" y="258" fill="#B8C9E8" font-family="Courier New,monospace" font-size="13">"MongoDB", "AI/ML"</text>
+  <text x="832" y="281" fill="#8EA8CC" font-family="Courier New,monospace" font-size="13">];</text>
+  <rect x="909" y="278" width="8" height="16" fill="#69D9E8"><animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/></rect>
+</svg>
