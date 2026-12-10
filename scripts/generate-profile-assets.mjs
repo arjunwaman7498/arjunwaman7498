@@ -1,0 +1,63 @@
+const username = "arjunwaman7498";
+const token = process.env.GITHUB_TOKEN;
+const headers = { Authorization: "Bearer " + token, Accept: "application/vnd.github+json", "X-GitHub-Api-Version": "2022-11-28" };
+async function api(path) {
+  const response = await fetch("https://api.github.com" + path, { headers });
+  if (!response.ok) throw new Error("GitHub API " + response.status + " for " + path);
+  return response.json();
+}
+const esc = value => String(value ?? "").replace(/[&<>"']/g, c => ({ "&":"&amp;", "<":"&lt;", ">":"&gt;", '"':"&quot;", "'":"&apos;" }[c]));
+const start = '<svg xmlns="http://www.w3.org/2000/svg" width="800" height="220" viewBox="0 0 800 220"><defs><linearGradient id="g" x1="0" x2="1"><stop stop-color="#7c3aed"/><stop offset="1" stop-color="#06b6d4"/></linearGradient></defs><rect width="800" height="220" rx="18" fill="#0d1117" stroke="#30363d"/>';
+const end = "</svg>";
+const text = (x,y,size,value,fill="#e6edf3",weight=400) => '<text x="' + x + '" y="' + y + '" fill="' + fill + '" font-family="Segoe UI,Arial,sans-serif" font-size="' + size + '" font-weight="' + weight + '">' + esc(value) + "</text>";
+const bar = (x,y,w,pct) => '<rect x="' + x + '" y="' + y + '" width="' + w + '" height="8" rx="4" fill="#30363d"/><rect x="' + x + '" y="' + y + '" width="' + Math.max(2,w*pct) + '" height="8" rx="4" fill="url(#g)"/>';
+const user = await api("/users/" + username);
+const repos = await api("/users/" + username + "/repos?per_page=100&type=owner&sort=updated");
+const nonFork = repos.filter(r => !r.fork);
+const stars = nonFork.reduce((n,r) => n + r.stargazers_count, 0);
+const forks = nonFork.reduce((n,r) => n + r.forks_count, 0);
+const totalSize = nonFork.reduce((n,r) => n + r.size, 0);
+const stats = start + text(32,42,20,"GITHUB OVERVIEW","#8b949e",600) + text(32,93,34,nonFork.length,"#ffffff",700) + text(32,119,13,"PUBLIC REPOSITORIES") + text(285,93,34,user.followers,"#ffffff",700) + text(285,119,13,"FOLLOWERS") + text(535,93,34,stars,"#ffffff",700) + text(535,119,13,"TOTAL STARS") + '<path d="M32 150H768" stroke="#30363d"/>' + text(32,184,14,"Forks: " + forks) + text(285,184,14,"Public repository data") + text(535,184,14,"Updated automatically") + end;
+const languageTotals = {};
+for (const repo of nonFork) {
+  if (!repo.languages_url) continue;
+  const response = await fetch(repo.languages_url, { headers });
+  if (response.ok) for (const [language,bytes] of Object.entries(await response.json())) languageTotals[language] = (languageTotals[language] || 0) + bytes;
+}
+const languages = Object.entries(languageTotals).sort((a,b) => b[1]-a[1]).slice(0,6);
+const totalBytes = languages.reduce((n,item) => n + item[1],0) || 1;
+let languageSvg = start + text(32,42,20,"TOP LANGUAGES","#8b949e",600);
+languages.forEach(([name,bytes],i) => { const y=78+i*23; const pct=bytes/totalBytes; languageSvg += text(32,y,13,name) + bar(250,y-10,470,pct) + text(735,y,12,Math.round(pct*100)+"%","#8b949e"); });
+languageSvg += end;
+const events = await api("/users/" + username + "/events/public?per_page=100");
+const activeDays = [...new Set(events.map(e => e.created_at.slice(0,10)))].sort().reverse();
+let streak = 0;
+if (activeDays.length) {
+  const day = new Date(); day.setUTCHours(0,0,0,0);
+  const today = day.toISOString().slice(0,10);
+  const yesterdayDate = new Date(day); yesterdayDate.setUTCDate(yesterdayDate.getUTCDate()-1);
+  const yesterday = yesterdayDate.toISOString().slice(0,10);
+  if (activeDays[0] === today || activeDays[0] === yesterday) {
+    let cursor = new Date(activeDays[0] + "T00:00:00Z");
+    for (const date of activeDays) {
+      if (date !== cursor.toISOString().slice(0,10)) break;
+      streak++; cursor.setUTCDate(cursor.getUTCDate()-1);
+    }
+  }
+}
+const streakSvg = start + text(32,42,20,"PUBLIC ACTIVITY STREAK","#8b949e",600) + text(32,125,64,streak,"#ffffff",700) + text(170,112,18,"consecutive active days") + text(32,175,13,"Based on recent public GitHub events; not the private contribution graph.","#8b949e") + end;
+const projects = [
+  ["online-job-portal-ai","ONLINE JOB PORTAL AI","Full-stack recruitment platform"],
+  ["aura-fashion-store","AURA FASHION STORE","E-commerce · React · Node.js"],
+  ["astrratech-learning-academy","ASTRATECH LEARNING ACADEMY","Learning platform"],
+  ["nova-ai-platform","NOVA AI PLATFORM","AI productivity platform"]
+];
+for (const [repoName,title,subtitle] of projects) {
+  const repo = await api("/repos/" + username + "/" + repoName);
+  const card = '<svg xmlns="http://www.w3.org/2000/svg" width="420" height="150" viewBox="0 0 420 150"><defs><linearGradient id="p" x1="0" x2="1"><stop stop-color="#7c3aed"/><stop offset="1" stop-color="#06b6d4"/></linearGradient></defs><rect width="420" height="150" rx="16" fill="#0d1117" stroke="#30363d"/><rect x="0" y="0" width="6" height="150" rx="3" fill="url(#p)"/>' + text(25,42,17,title,"#e6edf3",700) + text(25,70,12,subtitle,"#8b949e") + text(25,112,13,"★ " + repo.stargazers_count + "    ⑂ " + repo.forks_count + "     " + (repo.language || "Multiple technologies"),"#c9d1d9") + text(25,135,10,"github.com/" + username + "/" + repoName,"#58a6ff") + "</svg>";
+  await import("node:fs/promises").then(fs => fs.writeFile("assets/project-" + repoName + ".svg", card));
+}
+const fs = await import("node:fs/promises");
+await fs.writeFile("assets/github-stats.svg", stats);
+await fs.writeFile("assets/top-languages.svg", languageSvg);
+await fs.writeFile("assets/activity-streak.svg", streakSvg);
