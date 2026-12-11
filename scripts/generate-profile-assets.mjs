@@ -69,9 +69,9 @@ if (contributionToken) {
   for (let year = firstYear; year <= currentYear; year++) {
     const from = year + "-01-01T00:00:00Z";
     const to = year + "-12-31T23:59:59Z";
-    const data = await graphql('{ user(login: "' + username + '") { contributionsCollection(from: "' + from + '", to: "' + to + '") { contributionCalendar { totalContributions restrictedContributionsCount } } } }');
+    const data = await graphql('{ user(login: "' + username + '") { contributionsCollection(from: "' + from + '", to: "' + to + '") { restrictedContributionsCount contributionCalendar { totalContributions } } } }');
     const calendar = data.contributionsCollection.contributionCalendar;
-    const privateCount = calendar.restrictedContributionsCount;
+    const privateCount = data.contributionsCollection.restrictedContributionsCount;
     const totalCount = calendar.totalContributions;
     yearly.push({ year, publicCount: Math.max(0, totalCount - privateCount), privateCount, totalCount });
   }
