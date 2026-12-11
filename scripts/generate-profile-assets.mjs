@@ -7,17 +7,17 @@ async function api(path) {
   return response.json();
 }
 const esc = value => String(value ?? "").replace(/[&<>"']/g, c => ({ "&":"&amp;", "<":"&lt;", ">":"&gt;", '"':"&quot;", "'":"&apos;" }[c]));
-const start = '<svg xmlns="http://www.w3.org/2000/svg" width="800" height="220" viewBox="0 0 800 220"><defs><linearGradient id="g" x1="0" x2="1"><stop stop-color="#7c3aed"/><stop offset="1" stop-color="#06b6d4"/></linearGradient></defs><rect width="800" height="220" rx="18" fill="#0d1117" stroke="#30363d"/>';
+const start = '<svg xmlns="http://www.w3.org/2000/svg" width="800" height="220" viewBox="0 0 800 220"><defs><linearGradient id="g" x1="0" x2="1"><stop stop-color="#22d3ee"/><stop offset="1" stop-color="#e879f9"/></linearGradient></defs><rect width="800" height="220" rx="18" fill="#10152b" stroke="#5362a5"/>';
 const end = "</svg>";
 const text = (x,y,size,value,fill="#e6edf3",weight=400) => '<text x="' + x + '" y="' + y + '" fill="' + fill + '" font-family="Segoe UI,Arial,sans-serif" font-size="' + size + '" font-weight="' + weight + '">' + esc(value) + "</text>";
-const bar = (x,y,w,pct) => '<rect x="' + x + '" y="' + y + '" width="' + w + '" height="8" rx="4" fill="#30363d"/><rect x="' + x + '" y="' + y + '" width="' + Math.max(2,w*pct) + '" height="8" rx="4" fill="url(#g)"/>';
+const bar = (x,y,w,pct) => '<rect x="' + x + '" y="' + y + '" width="' + w + '" height="8" rx="4" fill="#5362a5"/><rect x="' + x + '" y="' + y + '" width="' + Math.max(2,w*pct) + '" height="8" rx="4" fill="url(#g)"/>';
 const user = await api("/users/" + username);
 const repos = await api("/users/" + username + "/repos?per_page=100&type=owner&sort=updated");
 const nonFork = repos.filter(r => !r.fork);
 const stars = nonFork.reduce((n,r) => n + r.stargazers_count, 0);
 const forks = nonFork.reduce((n,r) => n + r.forks_count, 0);
 const totalSize = nonFork.reduce((n,r) => n + r.size, 0);
-const stats = start + text(32,42,20,"GITHUB OVERVIEW","#8b949e",600) + text(32,93,34,nonFork.length,"#ffffff",700) + text(32,119,13,"PUBLIC REPOSITORIES") + text(285,93,34,user.followers,"#ffffff",700) + text(285,119,13,"FOLLOWERS") + text(535,93,34,stars,"#ffffff",700) + text(535,119,13,"TOTAL STARS") + '<path d="M32 150H768" stroke="#30363d"/>' + text(32,184,14,"Forks: " + forks) + text(285,184,14,"Public repository data") + text(535,184,14,"Updated automatically") + end;
+const stats = start + text(32,42,20,"GITHUB OVERVIEW","#8b949e",600) + text(32,93,34,nonFork.length,"#ffffff",700) + text(32,119,13,"PUBLIC REPOSITORIES") + text(285,93,34,user.followers,"#ffffff",700) + text(285,119,13,"FOLLOWERS") + text(535,93,34,stars,"#ffffff",700) + text(535,119,13,"TOTAL STARS") + '<path d="M32 150H768" stroke="#5362a5"/>' + text(32,184,14,"Forks: " + forks) + text(285,184,14,"Public repository data") + text(535,184,14,"Updated automatically") + end;
 const languageTotals = {};
 for (const repo of nonFork) {
   if (!repo.languages_url) continue;
@@ -82,7 +82,7 @@ if (contributionToken) {
     totalCount: a.totalCount + row.totalCount
   }), { publicCount: 0, privateCount: 0, totalCount: 0 });
   const height = 190 + yearly.length * 34;
-  lifetimeSvg = '<svg xmlns="http://www.w3.org/2000/svg" width="800" height="' + height + '" viewBox="0 0 800 ' + height + '"><rect width="800" height="' + height + '" rx="18" fill="#0d1117" stroke="#30363d"/>' +
+  lifetimeSvg = '<svg xmlns="http://www.w3.org/2000/svg" width="800" height="' + height + '" viewBox="0 0 800 ' + height + '"><rect width="800" height="' + height + '" rx="18" fill="#10152b" stroke="#5362a5"/>' +
     text(28,34,18,"LIFETIME CONTRIBUTIONS · PUBLIC + PRIVATE","#8b949e",600) +
     text(28,82,34,totals.totalCount.toLocaleString("en-US"),"#ffffff",700) +
     text(28,106,11,"TOTAL CONTRIBUTIONS · ALL YEARS") +
@@ -90,7 +90,7 @@ if (contributionToken) {
     text(285,106,11,"PUBLIC") +
     text(520,82,25,totals.privateCount.toLocaleString("en-US"),"#a371f7",700) +
     text(520,106,11,"PRIVATE · ANONYMIZED") +
-    '<path d="M28 125H772" stroke="#30363d"/>' +
+    '<path d="M28 125H772" stroke="#5362a5"/>' +
     text(28,148,11,"YEAR","#8b949e",600) +
     text(260,148,11,"PUBLIC","#58a6ff",600) +
     text(455,148,11,"PRIVATE","#a371f7",600) +
@@ -105,7 +105,7 @@ if (contributionToken) {
   });
   lifetimeSvg += text(28,height-15,10,"Private contribution counts are anonymized by GitHub; no private repository names or details are shown.","#8b949e") + end;
 } else {
-  lifetimeSvg = '<svg xmlns="http://www.w3.org/2000/svg" width="800" height="150" viewBox="0 0 800 150"><rect width="800" height="150" rx="18" fill="#0d1117" stroke="#30363d"/>' +
+  lifetimeSvg = '<svg xmlns="http://www.w3.org/2000/svg" width="800" height="150" viewBox="0 0 800 150"><rect width="800" height="150" rx="18" fill="#10152b" stroke="#5362a5"/>' +
     text(28,42,18,"LIFETIME CONTRIBUTIONS · PUBLIC + PRIVATE","#8b949e",600) +
     text(28,82,14,"Connect the GH_CONTRIBUTIONS_TOKEN repository secret to publish lifetime totals.") +
     text(28,112,11,"Use a GitHub token with read:user scope. The token is stored in Actions secrets, never in this repository.","#8b949e") + end;
@@ -120,7 +120,7 @@ const projects = [
 ];
 for (const [repoName,title,subtitle] of projects) {
   const repo = await api("/repos/" + username + "/" + repoName);
-  const card = '<svg xmlns="http://www.w3.org/2000/svg" width="420" height="150" viewBox="0 0 420 150"><defs><linearGradient id="p" x1="0" x2="1"><stop stop-color="#7c3aed"/><stop offset="1" stop-color="#06b6d4"/></linearGradient></defs><rect width="420" height="150" rx="16" fill="#0d1117" stroke="#30363d"/><rect x="0" y="0" width="6" height="150" rx="3" fill="url(#p)"/>' + text(25,42,17,title,"#e6edf3",700) + text(25,70,12,subtitle,"#8b949e") + text(25,112,13,"★ " + repo.stargazers_count + "    ⑂ " + repo.forks_count + "     " + (repo.language || "Multiple technologies"),"#c9d1d9") + text(25,135,10,"github.com/" + username + "/" + repoName,"#58a6ff") + "</svg>";
+  const card = '<svg xmlns="http://www.w3.org/2000/svg" width="420" height="150" viewBox="0 0 420 150"><defs><linearGradient id="p" x1="0" x2="1"><stop stop-color="#22d3ee"/><stop offset="1" stop-color="#e879f9"/></linearGradient></defs><rect width="420" height="150" rx="16" fill="#10152b" stroke="#5362a5"/><rect x="0" y="0" width="6" height="150" rx="3" fill="url(#p)"/>' + text(25,42,17,title,"#e6edf3",700) + text(25,70,12,subtitle,"#8b949e") + text(25,112,13,"★ " + repo.stargazers_count + "    ⑂ " + repo.forks_count + "     " + (repo.language || "Multiple technologies"),"#c9d1d9") + text(25,135,10,"github.com/" + username + "/" + repoName,"#58a6ff") + "</svg>";
   await import("node:fs/promises").then(fs => fs.writeFile("assets/project-" + repoName + ".svg", card));
 }
 const activityCounts = {};
@@ -128,8 +128,8 @@ for (const event of events) {
   const day = event.created_at.slice(0,10);
   activityCounts[day] = (activityCounts[day] || 0) + 1;
 }
-const cell = (x,y,count) => '<rect x="' + x + '" y="' + y + '" width="10" height="10" rx="2" fill="' + (count === 0 ? '#161b22' : count === 1 ? '#0e4429' : count < 4 ? '#006d32' : count < 7 ? '#26a641' : '#39d353') + '"/>';
-let activitySvg = '<svg xmlns="http://www.w3.org/2000/svg" width="800" height="150" viewBox="0 0 800 150"><rect width="800" height="150" rx="18" fill="#0d1117" stroke="#30363d"/>' + text(24,30,15,"RECENT PUBLIC GITHUB ACTIVITY","#8b949e",600);
+const cell = (x,y,count) => '<rect x="' + x + '" y="' + y + '" width="10" height="10" rx="2" fill="' + (count === 0 ? '#202747' : count === 1 ? '#164e8a' : count < 4 ? '#2563eb' : count < 7 ? '#7c3aed' : '#d946ef') + '"/>';
+let activitySvg = '<svg xmlns="http://www.w3.org/2000/svg" width="800" height="150" viewBox="0 0 800 150"><rect width="800" height="150" rx="18" fill="#10152b" stroke="#5362a5"/>' + text(24,30,15,"RECENT PUBLIC GITHUB ACTIVITY","#8b949e",600);
 for (let i=0;i<84;i++) {
   const date = new Date(); date.setUTCHours(0,0,0,0); date.setUTCDate(date.getUTCDate() - (83-i));
   const key = date.toISOString().slice(0,10);
