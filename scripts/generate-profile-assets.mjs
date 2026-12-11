@@ -47,7 +47,7 @@ if (activeDays.length) {
 }
 const streakSvg = start + text(32,42,20,"PUBLIC ACTIVITY STREAK","#8b949e",600) + text(32,125,64,streak,"#ffffff",700) + text(170,112,18,"consecutive active days") + text(32,175,13,"Based on recent public GitHub events; not the private contribution graph.","#8b949e") + end;
 
-/* Lifetime public + private contribution history.
+/* Lifetime public + private contribution history. Updated after GH_CONTRIBUTIONS_TOKEN setup.
    Private counts are anonymized by GitHub and require a user-authorized token
    with read:user scope, stored as the GH_CONTRIBUTIONS_TOKEN Actions secret. */
 const contributionToken = process.env.GH_CONTRIBUTIONS_TOKEN;
