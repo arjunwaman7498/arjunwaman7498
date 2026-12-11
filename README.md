@@ -15,7 +15,7 @@
 
 ---
 
-## `whoami` — About Me
+## <img src="https://img.shields.io/badge/01-ABOUT%20ME-6366F1?style=for-the-badge" alt="About me" />
 
 I'm **Arjun Waman**, a Full Stack Web Developer Intern at **The Edunest**, building responsive web experiences and practical application features.
 
@@ -25,7 +25,7 @@ I'm **Arjun Waman**, a Full Stack Web Developer Intern at **The Edunest**, build
 
 ---
 
-## ⚡ Technical Skills
+## <img src="https://img.shields.io/badge/02-TECH%20STACK-06B6D4?style=for-the-badge" alt="Tech stack" />
 
 **Programming Languages**
 
@@ -73,7 +73,7 @@ I'm **Arjun Waman**, a Full Stack Web Developer Intern at **The Edunest**, build
 
 ---
 
-## 🚀 Featured Projects
+## <img src="https://img.shields.io/badge/03-FEATURED%20PROJECTS-8B5CF6?style=for-the-badge" alt="Featured projects" />
 
 <div align="center">
 
@@ -95,7 +95,7 @@ I'm **Arjun Waman**, a Full Stack Web Developer Intern at **The Edunest**, build
 
 ---
 
-## 🧠 Engineering & AI Projects
+## <img src="https://img.shields.io/badge/04-ENGINEERING%20%26%20AI-EC4899?style=for-the-badge" alt="Engineering and AI" />
 
 ### AI-Based MRI Analysis
 A medical-image analysis project exploring AI/ML techniques for MRI data.
@@ -109,7 +109,7 @@ A computer-vision project using **YOLOv8, Deep SORT, MediaPipe, OpenCV, and Flas
 
 ---
 
-## 📊 GitHub Analytics
+## <img src="https://img.shields.io/badge/05-GITHUB%20ANALYTICS-0EA5E9?style=for-the-badge" alt="GitHub analytics" />
 
 <div align="center">
 
@@ -122,9 +122,13 @@ A computer-vision project using **YOLOv8, Deep SORT, MediaPipe, OpenCV, and Flas
 
 ---
 
-## 🐍 Contribution Activity
+## <img src="https://img.shields.io/badge/06-CONTRIBUTION%20ACTIVITY-A855F7?style=for-the-badge" alt="Contribution activity" />
 
-<img src="assets/public-activity.svg" alt="Recent public GitHub activity heatmap" width="100%" />
+<div align="center">
+
+**A colorful snapshot of my contribution journey**
+
+</div>
 
 <div align="center">
 
