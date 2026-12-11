@@ -192,6 +192,8 @@ A computer-vision prototype for analysing classroom video, detecting and trackin
 </tr>
 </table>
 
+</div>
+
 ---
 
 <div align="center">
