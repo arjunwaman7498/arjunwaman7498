@@ -22,6 +22,8 @@
 <a href="#engineering-lab"><img src="https://img.shields.io/badge/04-ENGINEERING-0F766E?style=flat-square&labelColor=082F32" alt="Jump to engineering lab" /></a>
 &nbsp;
 <a href="#github-pulse"><img src="https://img.shields.io/badge/05-GITHUB%20PULSE-0F766E?style=flat-square&labelColor=082F32" alt="Jump to GitHub activity" /></a>
+&nbsp;
+<a href="#consistency-in-motion"><img src="https://img.shields.io/badge/06-CONTRIBUTIONS-0F766E?style=flat-square&labelColor=082F32" alt="Jump to contribution activity" /></a>
 
 </div>
 
@@ -141,6 +143,7 @@ I'm **Arjun Waman**, a Full Stack Web Developer Intern at **The Edunest**. I enj
 **Source code:** [Online Job Portal AI](https://github.com/arjunwaman7498/online-job-portal-ai) · [AURA Fashion Store](https://github.com/arjunwaman7498/aura-fashion-store) · [Astratech Learning Academy](https://github.com/arjunwaman7498/astrratech-learning-academy) · [NOVA AI Platform](https://github.com/arjunwaman7498/nova-ai-platform)
 
 </details>
+
 ---
 
 <div align="center">
@@ -149,12 +152,8 @@ I'm **Arjun Waman**, a Full Stack Web Developer Intern at **The Edunest**. I enj
 
 *Applied AI, computer vision and practical software engineering — turning technical ideas into working prototypes.*
 
-<div align="center">
-
 <a href="https://github.com/arjunwaman7498/AI-Based-MRI-Analysis"><img src="assets/lab-mri-analysis.svg" alt="AI-based MRI analysis project card" width="48%" /></a>
 <a href="https://github.com/arjunwaman7498/Real-Time-Attention-Monitoring-System-For-Classroom"><img src="assets/lab-classroom-vision.svg" alt="Real-time classroom attention monitoring project card" width="48%" /></a>
-
-</div>
 
 <table>
 <tr>
@@ -192,6 +191,7 @@ A computer-vision prototype for analysing classroom video, detecting and trackin
 </td>
 </tr>
 </table>
+
 ---
 
 <div align="center">
