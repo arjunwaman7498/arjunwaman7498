@@ -147,31 +147,51 @@ I'm **Arjun Waman**, a Full Stack Web Developer Intern at **The Edunest**. I enj
 
 ### <img src="https://img.shields.io/badge/04-ENGINEERING%20LAB-0D9488?style=for-the-badge&labelColor=082F32" alt="Engineering lab" />
 
+*Applied AI, computer vision and practical software engineering — turning technical ideas into working prototypes.*
+
+<div align="center">
+
+<a href="https://github.com/arjunwaman7498/AI-Based-MRI-Analysis"><img src="assets/lab-mri-analysis.svg" alt="AI-based MRI analysis project card" width="48%" /></a>
+<a href="https://github.com/arjunwaman7498/Real-Time-Attention-Monitoring-System-For-Classroom"><img src="assets/lab-classroom-vision.svg" alt="Real-time classroom attention monitoring project card" width="48%" /></a>
+
 </div>
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-**◈ AI-BASED MRI ANALYSIS**
+**01 / AI-BASED MRI ANALYSIS**
 
-Exploring AI/ML techniques for medical-image analysis and MRI data.
+An educational deep-learning web application that accepts MRI images and predicts one of four model classes: glioma, meningioma, pituitary tumour or no tumour. Includes a doctor login, protected dashboard and analysis history.
 
-[**VIEW PROJECT →**](https://github.com/arjunwaman7498/AI-Based-MRI-Analysis)
+**Technical focus**
+- TensorFlow · Keras · NumPy
+- Python · Django · SQLite
+- Image upload and model inference workflow
+
+[**EXPLORE SOURCE CODE ↗**](https://github.com/arjunwaman7498/AI-Based-MRI-Analysis)
+
+<sub>Academic prototype only — not a clinically validated diagnostic tool.</sub>
 
 </td>
 <td width="50%" valign="top">
 
-**◈ REAL-TIME CLASSROOM ATTENTION MONITORING**
+**02 / REAL-TIME CLASSROOM ATTENTION MONITORING**
 
-Computer-vision workflow built around **YOLOv8 · Deep SORT · MediaPipe · OpenCV · Flask** for real-time classroom monitoring and attention analysis.
+A computer-vision prototype for analysing classroom video, detecting and tracking students, estimating gaze and head pose, and presenting engagement analytics in a dashboard.
 
-[**VIEW PROJECT →**](https://github.com/arjunwaman7498/Real-Time-Attention-Monitoring-System-For-Classroom)
+**Technical focus**
+- YOLOv8 · MediaPipe · OpenCV
+- Python · Flask · React · Vite
+- Detection → landmarks → gaze/head pose → analytics
+
+[**EXPLORE SOURCE CODE ↗**](https://github.com/arjunwaman7498/Real-Time-Attention-Monitoring-System-For-Classroom)
+
+<sub>Attention estimates are experimental indicators, not definitive measures of a student's engagement.</sub>
 
 </td>
 </tr>
 </table>
-
 ---
 
 <div align="center">
