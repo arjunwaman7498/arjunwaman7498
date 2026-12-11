@@ -28,7 +28,7 @@ const allLanguages = Object.entries(languageTotals).sort((a,b) => b[1]-a[1]);
 const languages = allLanguages.slice(0,6);
 const totalBytes = allLanguages.reduce((n,item) => n + item[1],0) || 1;
 let languageSvg = start + text(32,42,20,"TOP LANGUAGES","#8ABDB7",600);
-languages.forEach(([name,bytes],i) => { const y=78+i*23; const pct=bytes/totalBytes; languageSvg += text(32,y,13,name) + bar(250,y-10,470,pct) + text(735,y,12,Math.round(pct*100)+"%","#8ABDB7"); });
+languages.forEach(([name,bytes],i) => { const y=78+i*23; const pct=bytes/totalBytes; languageSvg += text(32,y,13,name) + bar(250,y-10,470,pct) + text(735,y,12,(pct > 0 && Math.round(pct*100) === 0 ? "<1" : Math.round(pct*100))+"%","#8ABDB7"); });
 languageSvg += end;
 const events = await api("/users/" + username + "/events/public?per_page=100");
 const activeDays = [...new Set(events.map(e => e.created_at.slice(0,10)))].sort().reverse();
