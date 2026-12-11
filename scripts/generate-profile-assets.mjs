@@ -63,7 +63,8 @@ if (contributionToken) {
     if (!response.ok || result.errors) throw new Error("GitHub contribution GraphQL request failed: " + JSON.stringify(result.errors || result));
     return result.data.user;
   };
-  const firstYear = Number(user.created_at.slice(0, 4));
+  const account = await graphql('{ user(login: "' + username + '") { createdAt } }');
+  const firstYear = Number(account.createdAt.slice(0, 4));
   const currentYear = new Date().getUTCFullYear();
   const yearly = [];
   for (let year = firstYear; year <= currentYear; year++) {
@@ -80,7 +81,7 @@ if (contributionToken) {
     privateCount: a.privateCount + row.privateCount,
     totalCount: a.totalCount + row.totalCount
   }), { publicCount: 0, privateCount: 0, totalCount: 0 });
-  const height = 155 + yearly.length * 34;
+  const height = 190 + yearly.length * 34;
   lifetimeSvg = '<svg xmlns="http://www.w3.org/2000/svg" width="800" height="' + height + '" viewBox="0 0 800 ' + height + '"><rect width="800" height="' + height + '" rx="18" fill="#0d1117" stroke="#30363d"/>' +
     text(28,34,18,"LIFETIME CONTRIBUTIONS · PUBLIC + PRIVATE","#8b949e",600) +
     text(28,82,34,totals.totalCount.toLocaleString("en-US"),"#ffffff",700) +
