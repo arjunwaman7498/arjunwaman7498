@@ -113,15 +113,16 @@ if (contributionToken) {
 await import("node:fs/promises").then(fs => fs.writeFile("assets/lifetime-contributions.svg", lifetimeSvg));
 
 const projects = [
-  ["online-job-portal-ai","ONLINE JOB PORTAL AI","Full-stack recruitment platform"],
-  ["aura-fashion-store","AURA FASHION STORE","E-commerce · React · Node.js"],
-  ["astrratech-learning-academy","ASTRATECH LEARNING ACADEMY","Learning platform"],
-  ["nova-ai-platform","NOVA AI PLATFORM","AI productivity platform"]
+  { repo:"online-job-portal-ai", title:"ONLINE JOB PORTAL AI", subtitle:"A smarter hiring workflow, from discovery to application.", category:"FULL-STACK PRODUCT", code:"01", tags:["REACT","NODE.JS","MONGODB"], accent:"#5EEAD4" },
+  { repo:"aura-fashion-store", title:"AURA FASHION STORE", subtitle:"A digital storefront designed around the shopping experience.", category:"COMMERCE EXPERIENCE", code:"02", tags:["E-COMMERCE","WEB APP","FULL STACK"], accent:"#67E8F9" },
+  { repo:"astrratech-learning-academy", title:"ASTRATECH LEARNING ACADEMY", subtitle:"A learning platform built to bring education online.", category:"EDTECH PLATFORM", code:"03", tags:["EDUCATION","RESPONSIVE UI","PLATFORM"], accent:"#2DD4BF" },
+  { repo:"nova-ai-platform", title:"NOVA AI PLATFORM", subtitle:"An AI-focused platform with a modern product interface.", category:"AI PRODUCT", code:"04", tags:["ARTIFICIAL INTELLIGENCE","PRODUCT UI","WEB"], accent:"#A5F3FC" }
 ];
-for (const [repoName,title,subtitle] of projects) {
-  const repo = await api("/repos/" + username + "/" + repoName);
-  const card = '<svg xmlns="http://www.w3.org/2000/svg" width="420" height="150" viewBox="0 0 420 150"><defs><linearGradient id="p" x1="0" x2="1"><stop stop-color="#2DD4BF"/><stop offset="1" stop-color="#67E8F9"/></linearGradient></defs><rect width="420" height="150" rx="16" fill="#071F22" stroke="#17636A"/><rect x="0" y="0" width="6" height="150" rx="3" fill="url(#p)"/>' + text(25,42,17,title,"#D9FFFA",700) + text(25,70,12,subtitle,"#8ABDB7") + text(25,112,13,"★ " + repo.stargazers_count + "    ⑂ " + repo.forks_count + "     " + (repo.language || "Multiple technologies"),"#c9d1d9") + text(25,135,10,"github.com/" + username + "/" + repoName,"#5EEAD4") + "</svg>";
-  await import("node:fs/promises").then(fs => fs.writeFile("assets/project-" + repoName + ".svg", card));
+for (const project of projects) {
+  const repo = await api("/repos/" + username + "/" + project.repo);
+  const chips = project.tags.map((tag, i) => '<rect x="' + (26 + project.tags.slice(0,i).reduce((n,t) => n + Math.max(58,t.length*6.2+20),0)) + '" y="139" width="' + Math.max(58,tag.length*6.2+20) + '" height="22" rx="11" fill="#10383B" stroke="#205C60"/><text x="' + (36 + project.tags.slice(0,i).reduce((n,t) => n + Math.max(58,t.length*6.2+20),0)) + '" y="154" fill="#B8EDE6" font-family="Segoe UI,Arial,sans-serif" font-size="9" letter-spacing=".5">' + esc(tag) + '</text>').join("");
+  const card = '<svg xmlns="http://www.w3.org/2000/svg" width="560" height="190" viewBox="0 0 560 190"><defs><linearGradient id="edge" x1="0" y1="0" x2="1" y2="1"><stop stop-color="' + project.accent + '"/><stop offset="1" stop-color="#0F766E"/></linearGradient><radialGradient id="glow"><stop stop-color="' + project.accent + '" stop-opacity=".22"/><stop offset="1" stop-color="' + project.accent + '" stop-opacity="0"/></radialGradient></defs><rect x="1" y="1" width="558" height="188" rx="18" fill="#061B1E" stroke="#17636A"/><ellipse cx="510" cy="18" rx="125" ry="90" fill="url(#glow)"><animate attributeName="opacity" values=".45;.9;.45" dur="5s" repeatCount="indefinite"/></ellipse><path d="M18 18V172" stroke="url(#edge)" stroke-width="3" stroke-linecap="round"/><text x="32" y="31" fill="' + project.accent + '" font-family="Segoe UI,Arial,sans-serif" font-size="10" font-weight="700" letter-spacing="2">' + project.category + '</text><text x="525" y="34" fill="#477D7C" font-family="Segoe UI,Arial,sans-serif" font-size="12" text-anchor="end">' + project.code + ' / 04</text><text x="32" y="75" fill="#E6FFFB" font-family="Segoe UI,Arial,sans-serif" font-size="21" font-weight="700">' + project.title + '</text><text x="32" y="101" fill="#91BDB8" font-family="Segoe UI,Arial,sans-serif" font-size="12">' + esc(project.subtitle) + '</text>' + chips + '<path d="M32 174H528" stroke="#164448"/><text x="32" y="185" fill="#6FAAA4" font-family="Segoe UI,Arial,sans-serif" font-size="9">★ ' + repo.stargazers_count + '   ·   FORKS ' + repo.forks_count + '   ·   ' + esc(repo.language || "MULTI-TECH") + '</text><circle cx="522" cy="174" r="4" fill="' + project.accent + '"><animate attributeName="opacity" values="1;.3;1" dur="2s" repeatCount="indefinite"/></circle></svg>';
+  await import("node:fs/promises").then(fs => fs.writeFile("assets/project-" + project.repo + ".svg", card));
 }
 const activityCounts = {};
 for (const event of events) {
