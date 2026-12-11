@@ -14,7 +14,7 @@ permissions:
 
 concurrency:
   group: profile-visuals
-  cancel-in-progress: true
+  cancel-in-progress: false
 
 jobs:
   generate-profile-assets:
@@ -24,6 +24,7 @@ jobs:
         uses: actions/checkout@v4
         with:
           token: ${{ secrets.GITHUB_TOKEN }}
+          fetch-depth: 0
 
       - name: Set up Node.js
         uses: actions/setup-node@v4
@@ -45,6 +46,7 @@ jobs:
             echo "No visual changes to publish."
           else
             git commit -m "chore: refresh self-hosted profile visuals"
+            git pull --rebase origin main
             git push
           fi
 
