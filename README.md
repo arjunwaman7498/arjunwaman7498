@@ -4,146 +4,188 @@
 
 <br/>
 
-<a href="https://www.linkedin.com/in/arjun-waman-43838a315/">
-  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-</a>
-<a href="https://github.com/arjunwaman7498">
-  <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-</a>
+<a href="https://www.linkedin.com/in/arjun-waman-43838a315/"><img src="https://img.shields.io/badge/LINKEDIN-LET'S%20CONNECT-0D9488?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+&nbsp;
+<a href="https://github.com/arjunwaman7498"><img src="https://img.shields.io/badge/GITHUB-EXPLORE%20MY%20WORK-134E4A?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+
+<br/><br/>
+<img src="https://img.shields.io/badge/OPEN%20TO-FULL%20STACK%20%7C%20REACT%20%7C%20SOFTWARE%20ENGINEERING-14B8A6?style=flat-square&labelColor=082F32" alt="Open to opportunities" />
 
 </div>
 
 ---
 
-## <img src="https://img.shields.io/badge/01-ABOUT%20ME-6366F1?style=for-the-badge" alt="About me" />
+<div align="center">
 
-I'm **Arjun Waman**, a Full Stack Web Developer Intern at **The Edunest**, building responsive web experiences and practical application features.
+### <img src="https://img.shields.io/badge/01-INTRODUCTION-14B8A6?style=for-the-badge&labelColor=082F32" alt="Introduction" />
 
-- Focused on full-stack development, modern frontend experiences, and AI-powered applications.
-- Interested in building useful products with clean interfaces and reliable backend systems.
-- Open to relevant opportunities in **Full Stack Development, React Development, and Software Engineering**.
+</div>
+
+### Building digital experiences that feel as good as they work.
+
+I'm **Arjun Waman**, a Full Stack Web Developer Intern at **The Edunest**. I enjoy turning ideas into polished, responsive web applications — from thoughtful interfaces to dependable backend systems.
+
+- **Currently building:** Full-stack web experiences and practical product features.
+- **Exploring:** AI-powered applications, computer vision, and modern web engineering.
+- **My approach:** User-first design, maintainable code, and details that make products feel complete.
+- **Looking for:** Full Stack Developer, React Developer, and Software Engineering opportunities.
 
 ---
 
-## <img src="https://img.shields.io/badge/02-TECH%20STACK-06B6D4?style=for-the-badge" alt="Tech stack" />
+<div align="center">
 
-**Programming Languages**
+### <img src="https://img.shields.io/badge/02-TECH%20ARSENAL-2DD4BF?style=for-the-badge&labelColor=082F32" alt="Tech arsenal" />
 
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=databricks&logoColor=white)
+</div>
 
-**Frontend**
+<table>
+<tr>
+<td width="50%" valign="top">
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+**⌘ LANGUAGES**
 
-**Backend & Databases**
+![Java](https://img.shields.io/badge/Java-0F766E?style=flat-square&logo=openjdk&logoColor=white)
+![Python](https://img.shields.io/badge/Python-0F766E?style=flat-square&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-0F766E?style=flat-square&logo=javascript&logoColor=white)
+![C++](https://img.shields.io/badge/C++-0F766E?style=flat-square&logo=cplusplus&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-0F766E?style=flat-square&logo=databricks&logoColor=white)
 
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+**✦ FRONTEND**
 
-**AI / ML, Computer Vision & Data**
+![HTML5](https://img.shields.io/badge/HTML5-115E59?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-115E59?style=flat-square&logo=css3&logoColor=white)
+![React.js](https://img.shields.io/badge/React.js-115E59?style=flat-square&logo=react&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-115E59?style=flat-square&logo=tailwindcss&logoColor=white)
 
-![Machine Learning](https://img.shields.io/badge/Machine_Learning-8A2BE2?style=flat-square)
-![Deep Learning](https://img.shields.io/badge/Deep_Learning-6A5ACD?style=flat-square)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
-![Keras](https://img.shields.io/badge/Keras-D00000?style=flat-square&logo=keras&logoColor=white)
-![Scikit--learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
-![YOLOv8](https://img.shields.io/badge/YOLOv8-111F68?style=flat-square)
-![MediaPipe](https://img.shields.io/badge/MediaPipe-0097A7?style=flat-square)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+**✦ BACKEND & DATABASES**
 
-**Tools & Core Computer Science**
+![Node.js](https://img.shields.io/badge/Node.js-134E4A?style=flat-square&logo=nodedotjs&logoColor=white)
+![Express.js](https://img.shields.io/badge/Express.js-134E4A?style=flat-square&logo=express&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-134E4A?style=flat-square&logo=flask&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-134E4A?style=flat-square&logo=mongodb&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-134E4A?style=flat-square&logo=mysql&logoColor=white)
 
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
+</td>
+<td width="50%" valign="top">
+
+**✦ AI / ML & COMPUTER VISION**
+
+![Machine Learning](https://img.shields.io/badge/Machine_Learning-0F766E?style=flat-square)
+![Deep Learning](https://img.shields.io/badge/Deep_Learning-0F766E?style=flat-square)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-0F766E?style=flat-square&logo=tensorflow&logoColor=white)
+![Keras](https://img.shields.io/badge/Keras-0F766E?style=flat-square&logo=keras&logoColor=white)
+![Scikit--learn](https://img.shields.io/badge/Scikit--learn-0F766E?style=flat-square&logo=scikitlearn&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-0F766E?style=flat-square&logo=opencv&logoColor=white)
+![YOLOv8](https://img.shields.io/badge/YOLOv8-0F766E?style=flat-square)
+![MediaPipe](https://img.shields.io/badge/MediaPipe-0F766E?style=flat-square)
+![NumPy](https://img.shields.io/badge/NumPy-0F766E?style=flat-square&logo=numpy&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-0F766E?style=flat-square&logo=pandas&logoColor=white)
+
+**✦ TOOLS & ENGINEERING**
+
+![Git](https://img.shields.io/badge/Git-115E59?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-115E59?style=flat-square&logo=github&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-115E59?style=flat-square&logo=postman&logoColor=white)
+
+**CORE COMPUTER SCIENCE**
 
 `Data Structures & Algorithms` · `OOP` · `DBMS` · `Operating Systems` · `Computer Networks`
 
----
+</td>
+</tr>
+</table>
 
-## <img src="https://img.shields.io/badge/03-FEATURED%20PROJECTS-8B5CF6?style=for-the-badge" alt="Featured projects" />
+---
 
 <div align="center">
 
-<a href="https://github.com/arjunwaman7498/online-job-portal-ai"><img src="assets/project-online-job-portal-ai.svg" alt="Online Job Portal AI repository card" width="48%" /></a>
-<a href="https://github.com/arjunwaman7498/aura-fashion-store"><img src="assets/project-aura-fashion-store.svg" alt="AURA Fashion Store repository card" width="48%" /></a>
-<a href="https://github.com/arjunwaman7498/astrratech-learning-academy"><img src="assets/project-astrratech-learning-academy.svg" alt="Astratech Learning Academy repository card" width="48%" /></a>
-<a href="https://github.com/arjunwaman7498/nova-ai-platform"><img src="assets/project-nova-ai-platform.svg" alt="NOVA AI Platform repository card" width="48%" /></a>
+### <img src="https://img.shields.io/badge/03-SELECTED%20BUILDS-5EEAD4?style=for-the-badge&labelColor=082F32" alt="Selected builds" />
+
+*Ideas shaped into interfaces, workflows, and working products.*
+
+<a href="https://github.com/arjunwaman7498/online-job-portal-ai"><img src="assets/project-online-job-portal-ai.svg" alt="Online Job Portal AI" width="48%" /></a>
+<a href="https://github.com/arjunwaman7498/aura-fashion-store"><img src="assets/project-aura-fashion-store.svg" alt="AURA Fashion Store" width="48%" /></a>
+<a href="https://github.com/arjunwaman7498/astrratech-learning-academy"><img src="assets/project-astrratech-learning-academy.svg" alt="Astratech Learning Academy" width="48%" /></a>
+<a href="https://github.com/arjunwaman7498/nova-ai-platform"><img src="assets/project-nova-ai-platform.svg" alt="NOVA AI Platform" width="48%" /></a>
 
 </div>
 
-### Project demos
+<details>
+<summary><strong>↗ Explore project demos and source code</strong></summary>
 
-| Project | Live demo | Source code |
-|---|---|---|
-| Online Job Portal AI | [Frontend](https://online-job-portal-ai-frontend.onrender.com) · [Backend](https://online-job-portal-ai.onrender.com) | [GitHub](https://github.com/arjunwaman7498/online-job-portal-ai) |
-| AURA Fashion Store | [Frontend](https://aura-fashion-frontend-slvd.onrender.com) · [Backend](https://aura-fashion-store.onrender.com) | [GitHub](https://github.com/arjunwaman7498/aura-fashion-store) |
-| Astratech Learning Academy | Deployment link to be added later | [GitHub](https://github.com/arjunwaman7498/astrratech-learning-academy) |
-| NOVA AI Platform | [Live demo](https://nova-ai-platform-one.vercel.app) | [GitHub](https://github.com/arjunwaman7498/nova-ai-platform) |
+| Project | Live experience | Repository |
+|:--|:--|:--|
+| **Online Job Portal AI** | [Frontend](https://online-job-portal-ai-frontend.onrender.com) · [Backend](https://online-job-portal-ai.onrender.com) | [Source](https://github.com/arjunwaman7498/online-job-portal-ai) |
+| **AURA Fashion Store** | [Frontend](https://aura-fashion-frontend-slvd.onrender.com) · [Backend](https://aura-fashion-store.onrender.com) | [Source](https://github.com/arjunwaman7498/aura-fashion-store) |
+| **Astratech Learning Academy** | Deployment link to be added later | [Source](https://github.com/arjunwaman7498/astrratech-learning-academy) |
+| **NOVA AI Platform** | [Live demo](https://nova-ai-platform-one.vercel.app) | [Source](https://github.com/arjunwaman7498/nova-ai-platform) |
 
----
-
-## <img src="https://img.shields.io/badge/04-ENGINEERING%20%26%20AI-EC4899?style=for-the-badge" alt="Engineering and AI" />
-
-### AI-Based MRI Analysis
-A medical-image analysis project exploring AI/ML techniques for MRI data.
-
-[View repository](https://github.com/arjunwaman7498/AI-Based-MRI-Analysis)
-
-### Real-Time Classroom Attention Monitoring System
-A computer-vision project using **YOLOv8, Deep SORT, MediaPipe, OpenCV, and Flask** to explore real-time classroom monitoring and attention analysis.
-
-[View repository](https://github.com/arjunwaman7498/Real-Time-Attention-Monitoring-System-For-Classroom)
+</details>
 
 ---
-
-## <img src="https://img.shields.io/badge/05-GITHUB%20ANALYTICS-0EA5E9?style=for-the-badge" alt="GitHub analytics" />
 
 <div align="center">
 
-<img src="assets/github-stats.svg" alt="GitHub statistics generated from public repository data" width="100%" />
-<img src="assets/top-languages.svg" alt="Top programming languages across public repositories" width="100%" />
-<img src="assets/activity-streak.svg" alt="Recent public GitHub activity streak" width="100%" />
-<img src="assets/lifetime-contributions.svg" alt="Lifetime public and anonymized private GitHub contributions by year" width="100%" />
+### <img src="https://img.shields.io/badge/04-ENGINEERING%20LAB-0D9488?style=for-the-badge&labelColor=082F32" alt="Engineering lab" />
+
+</div>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+**◈ AI-BASED MRI ANALYSIS**
+
+Exploring AI/ML techniques for medical-image analysis and MRI data.
+
+[**VIEW PROJECT →**](https://github.com/arjunwaman7498/AI-Based-MRI-Analysis)
+
+</td>
+<td width="50%" valign="top">
+
+**◈ REAL-TIME CLASSROOM ATTENTION MONITORING**
+
+Computer-vision workflow built around **YOLOv8 · Deep SORT · MediaPipe · OpenCV · Flask** for real-time classroom monitoring and attention analysis.
+
+[**VIEW PROJECT →**](https://github.com/arjunwaman7498/Real-Time-Attention-Monitoring-System-For-Classroom)
+
+</td>
+</tr>
+</table>
+
+---
+
+<div align="center">
+
+### <img src="https://img.shields.io/badge/05-GITHUB%20PULSE-2DD4BF?style=for-the-badge&labelColor=082F32" alt="GitHub pulse" />
+
+*An automatically refreshed snapshot of my open-source activity.*
+
+<img src="assets/github-stats.svg" alt="GitHub overview" width="100%" />
+<img src="assets/top-languages.svg" alt="Top programming languages" width="100%" />
+<img src="assets/activity-streak.svg" alt="Recent public activity streak" width="100%" />
+<img src="assets/lifetime-contributions.svg" alt="Lifetime public and anonymized private contributions by year" width="100%" />
 
 </div>
 
 ---
 
-## <img src="https://img.shields.io/badge/06-CONTRIBUTION%20ACTIVITY-A855F7?style=for-the-badge" alt="Contribution activity" />
-
 <div align="center">
 
-**A colorful snapshot of my contribution journey**
+### <img src="https://img.shields.io/badge/06-CONSISTENCY%20IN%20MOTION-14B8A6?style=for-the-badge&labelColor=082F32" alt="Consistency in motion" />
 
-</div>
-
-<div align="center">
+*Every contribution is a small step forward.*
 
 <img src="https://raw.githubusercontent.com/arjunwaman7498/arjunwaman7498/output/github-contribution-grid-snake-dark.svg" alt="Animated GitHub contribution snake" width="100%" />
 
-</div>
-
----
-
-<div align="center">
+<br/>
 
 <img src="https://raw.githubusercontent.com/arjunwaman7498/arjunwaman7498/main/assets/divider.svg" alt="" width="100%" />
 
-**Thanks for visiting my profile!**
+### Thanks for stopping by.
 
-*Building, learning, and shipping — one project at a time.*
+**Crafting · Learning · Shipping · Repeating**
+
+<a href="https://www.linkedin.com/in/arjun-waman-43838a315/">LET'S BUILD SOMETHING MEANINGFUL ↗</a>
 
 </div>
