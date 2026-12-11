@@ -14,15 +14,16 @@ permissions:
 
 concurrency:
   group: profile-visuals
-  cancel-in-progress: false
+  cancel-in-progress: true
 
 jobs:
   generate-profile-assets:
     runs-on: ubuntu-latest
     steps:
-      - name: Check out profile repository
+      - name: Check out latest profile repository
         uses: actions/checkout@v4
         with:
+          ref: main
           token: ${{ secrets.GITHUB_TOKEN }}
           fetch-depth: 0
 
@@ -46,8 +47,7 @@ jobs:
             echo "No visual changes to publish."
           else
             git commit -m "chore: refresh self-hosted profile visuals"
-            git pull --rebase origin main
-            git push
+            git push origin HEAD:main
           fi
 
       - name: Generate contribution snake
