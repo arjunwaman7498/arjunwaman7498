@@ -24,8 +24,9 @@ for (const repo of nonFork) {
   const response = await fetch(repo.languages_url, { headers });
   if (response.ok) for (const [language,bytes] of Object.entries(await response.json())) languageTotals[language] = (languageTotals[language] || 0) + bytes;
 }
-const languages = Object.entries(languageTotals).sort((a,b) => b[1]-a[1]).slice(0,6);
-const totalBytes = languages.reduce((n,item) => n + item[1],0) || 1;
+const allLanguages = Object.entries(languageTotals).sort((a,b) => b[1]-a[1]);
+const languages = allLanguages.slice(0,6);
+const totalBytes = allLanguages.reduce((n,item) => n + item[1],0) || 1;
 let languageSvg = start + text(32,42,20,"TOP LANGUAGES","#8ABDB7",600);
 languages.forEach(([name,bytes],i) => { const y=78+i*23; const pct=bytes/totalBytes; languageSvg += text(32,y,13,name) + bar(250,y-10,470,pct) + text(735,y,12,Math.round(pct*100)+"%","#8ABDB7"); });
 languageSvg += end;
@@ -129,14 +130,16 @@ for (const event of events) {
   const day = event.created_at.slice(0,10);
   activityCounts[day] = (activityCounts[day] || 0) + 1;
 }
-const cell = (x,y,count) => '<rect x="' + x + '" y="' + y + '" width="10" height="10" rx="2" fill="' + (count === 0 ? '#123A3D' : count === 1 ? '#0F766E' : count < 4 ? '#0D9488' : count < 7 ? '#14B8A6' : '#67E8F9') + '"/>';
-let activitySvg = '<svg xmlns="http://www.w3.org/2000/svg" width="800" height="150" viewBox="0 0 800 150"><rect width="800" height="150" rx="18" fill="#071F22" stroke="#17636A"/>' + text(24,30,15,"RECENT PUBLIC GITHUB ACTIVITY","#8ABDB7",600);
+const cell = (x,y,count) => '<rect x="' + x + '" y="' + y + '" width="48" height="9" rx="3" fill="' + (count === 0 ? '#123A3D' : count === 1 ? '#0F766E' : count < 4 ? '#0D9488' : count < 7 ? '#14B8A6' : '#67E8F9') + '"/>';
+let activitySvg = '<svg xmlns="http://www.w3.org/2000/svg" width="800" height="150" viewBox="0 0 800 150"><rect width="800" height="150" rx="18" fill="#071F22" stroke="#17636A"/>' + text(24,30,15,"RECENT PUBLIC GITHUB ACTIVITY · LAST 12 WEEKS","#8ABDB7",600);
 for (let i=0;i<84;i++) {
   const date = new Date(); date.setUTCHours(0,0,0,0); date.setUTCDate(date.getUTCDate() - (83-i));
   const key = date.toISOString().slice(0,10);
-  activitySvg += cell(24 + Math.floor(i/12)*15, 43 + (i%12)*8, activityCounts[key] || 0);
+  const col = Math.floor(i/7);
+  const row = i%7;
+  activitySvg += cell(24 + col*62, 43 + row*12, activityCounts[key] || 0);
 }
-activitySvg += text(24,146,10,"Recent public events only · GitHub's private contribution totals are not exposed by this public endpoint.","#8ABDB7") + end;
+activitySvg += text(24,139,10,"Each column represents one week · Recent public events only; private activity is counted in the lifetime summary above.","#8ABDB7") + end;
 const fs = await import("node:fs/promises");
 await fs.writeFile("assets/public-activity.svg", activitySvg);
 await fs.writeFile("assets/github-stats.svg", stats);
