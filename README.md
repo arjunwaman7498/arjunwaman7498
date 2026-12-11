@@ -119,27 +119,28 @@ I'm **Arjun Waman**, a Full Stack Web Developer Intern at **The Edunest**. I enj
 
 ### <img src="https://img.shields.io/badge/03-SELECTED%20BUILDS-5EEAD4?style=for-the-badge&labelColor=082F32" alt="Selected builds" />
 
-*Ideas shaped into interfaces, workflows, and working products.*
+*Four builds. Four different product challenges — from full-stack workflows to polished product experiences.*
 
-<a href="https://github.com/arjunwaman7498/online-job-portal-ai"><img src="assets/project-online-job-portal-ai.svg" alt="Online Job Portal AI" width="48%" /></a>
-<a href="https://github.com/arjunwaman7498/aura-fashion-store"><img src="assets/project-aura-fashion-store.svg" alt="AURA Fashion Store" width="48%" /></a>
-<a href="https://github.com/arjunwaman7498/astrratech-learning-academy"><img src="assets/project-astrratech-learning-academy.svg" alt="Astratech Learning Academy" width="48%" /></a>
-<a href="https://github.com/arjunwaman7498/nova-ai-platform"><img src="assets/project-nova-ai-platform.svg" alt="NOVA AI Platform" width="48%" /></a>
+<a href="https://github.com/arjunwaman7498/online-job-portal-ai"><img src="assets/project-online-job-portal-ai.svg" alt="Online Job Portal — role-based hiring platform built with React, Node.js, Express and MongoDB" width="48%" /></a>
+<a href="https://github.com/arjunwaman7498/aura-fashion-store"><img src="assets/project-aura-fashion-store.svg" alt="AURA Fashion Store — full-stack fashion e-commerce application built with React, Express, PostgreSQL and Prisma" width="48%" /></a>
+<a href="https://github.com/arjunwaman7498/astrratech-learning-academy"><img src="assets/project-astrratech-learning-academy.svg" alt="Astratech Learning Academy — education website and MongoDB-backed content management system" width="48%" /></a>
+<a href="https://github.com/arjunwaman7498/nova-ai-platform"><img src="assets/project-nova-ai-platform.svg" alt="NOVA — responsive AI productivity SaaS concept landing page built with React" width="48%" /></a>
 
 </div>
 
 <details>
-<summary><strong>↗ Explore project demos and source code</strong></summary>
+<summary><strong>↗ Explore project breakdown, live demos and source code</strong></summary>
 
-| Project | Live experience | Repository |
-|:--|:--|:--|
-| **Online Job Portal AI** | [Frontend](https://online-job-portal-ai-frontend.onrender.com) · [Backend](https://online-job-portal-ai.onrender.com) | [Source](https://github.com/arjunwaman7498/online-job-portal-ai) |
-| **AURA Fashion Store** | [Frontend](https://aura-fashion-frontend-slvd.onrender.com) · [Backend](https://aura-fashion-store.onrender.com) | [Source](https://github.com/arjunwaman7498/aura-fashion-store) |
-| **Astratech Learning Academy** | Deployment link to be added later | [Source](https://github.com/arjunwaman7498/astrratech-learning-academy) |
-| **NOVA AI Platform** | [Live demo](https://nova-ai-platform-one.vercel.app) | [Source](https://github.com/arjunwaman7498/nova-ai-platform) |
+| Project | What it does | Technology | Live experience |
+|:--|:--|:--|:--|
+| **Online Job Portal AI** | Role-based hiring portal connecting jobseekers, recruiters and admins. Includes job discovery, applications, recruiter job management, admin controls, JWT authentication and password reset. | React · Tailwind CSS · Node.js · Express · MongoDB | [Frontend](https://online-job-portal-ai-frontend.onrender.com) · [Backend API](https://online-job-portal-ai.onrender.com) |
+| **AURA Fashion Store** | Full-stack women's fashion store with product search and filters, cart, wishlist, customer accounts, checkout, order history and admin product/order management. | React · Tailwind CSS · Node.js · Express · PostgreSQL · Prisma | [Storefront](https://aura-fashion-frontend-slvd.onrender.com) · [Backend API](https://aura-fashion-store.onrender.com) |
+| **Astratech Learning Academy** | Responsive coaching-academy website with database-backed public content, enquiry capture and a protected admin CMS for courses, faculty, results, notices and resources. | React · Vite · Framer Motion · Express · MongoDB Atlas · Mongoose · JWT | Deployment link to be added |
+| **NOVA AI Platform** | Front-end SaaS concept for an AI productivity product, showcasing task and project management, collaboration, workflow automation, analytics, pricing and interactive UI sections. | React · Vite · JavaScript · CSS · Lucide React | [Live concept](https://nova-ai-platform-one.vercel.app) |
+
+**Source code:** [Online Job Portal AI](https://github.com/arjunwaman7498/online-job-portal-ai) · [AURA Fashion Store](https://github.com/arjunwaman7498/aura-fashion-store) · [Astratech Learning Academy](https://github.com/arjunwaman7498/astrratech-learning-academy) · [NOVA AI Platform](https://github.com/arjunwaman7498/nova-ai-platform)
 
 </details>
-
 ---
 
 <div align="center">
