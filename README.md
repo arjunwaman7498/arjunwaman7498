@@ -11,6 +11,18 @@
 <br/><br/>
 <img src="https://img.shields.io/badge/OPEN%20TO-FULL%20STACK%20%7C%20REACT%20%7C%20SOFTWARE%20ENGINEERING-14B8A6?style=flat-square&labelColor=082F32" alt="Open to opportunities" />
 
+<br/><br/>
+
+<a href="#introduction"><img src="https://img.shields.io/badge/01-INTRO-0F766E?style=flat-square&labelColor=082F32" alt="Jump to introduction" /></a>
+&nbsp;
+<a href="#tech-arsenal"><img src="https://img.shields.io/badge/02-SKILLS-0F766E?style=flat-square&labelColor=082F32" alt="Jump to technical skills" /></a>
+&nbsp;
+<a href="#selected-builds"><img src="https://img.shields.io/badge/03-PROJECTS-0F766E?style=flat-square&labelColor=082F32" alt="Jump to projects" /></a>
+&nbsp;
+<a href="#engineering-lab"><img src="https://img.shields.io/badge/04-ENGINEERING-0F766E?style=flat-square&labelColor=082F32" alt="Jump to engineering lab" /></a>
+&nbsp;
+<a href="#github-pulse"><img src="https://img.shields.io/badge/05-GITHUB%20PULSE-0F766E?style=flat-square&labelColor=082F32" alt="Jump to GitHub activity" /></a>
+
 </div>
 
 ---
