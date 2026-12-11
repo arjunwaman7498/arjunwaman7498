@@ -30,6 +30,12 @@ I'm **Arjun Waman**, a Full Stack Web Developer Intern at **The Edunest**. I enj
 - **My approach:** User-first design, maintainable code, and details that make products feel complete.
 - **Looking for:** Full Stack Developer, React Developer, and Software Engineering opportunities.
 
+<div align="center">
+
+<img src="assets/dev-terminal.svg" alt="Animated developer terminal showing build and deployment workflow" width="100%" />
+
+</div>
+
 ---
 
 <div align="center">
