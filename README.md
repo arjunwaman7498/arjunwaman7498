@@ -4,12 +4,6 @@
 
 <br/>
 
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/arjunwaman7498/arjunwaman7498/main/assets/profile-frame.svg" alt="Arjun Waman profile portrait in a neon gradient frame" width="280" />
-
-</div>
-
 <a href="https://www.linkedin.com/in/arjun-waman-43838a315/">
   <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
 </a>
